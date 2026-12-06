@@ -5,13 +5,6 @@
   "bankstatementparser_writer_qif/writer.py::_normalize_records": {
     "cyclomatic": 12
   },
-  "tests/test_suite_conformance.py": {
-    "file_lines": 678
-  },
-  "tests/test_suite_conformance.py::_dev_spec": {
-    "cognitive": 23,
-    "cyclomatic": 12
-  },
   "tests/test_writer.py::test_coercion_edge_cases": {
     "cyclomatic": 15
   },
